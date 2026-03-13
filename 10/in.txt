@@ -1,0 +1,5 @@
+Author;          Book's Name;               Publication Year;   Number of Pages;   Price;
+E. Hemingway;    The Old Man and The Sea;   1952;               104;               250.00;
+E. Hemingway;    The Old Man and The Sea;   1952;               104;               250.00;
+E. Hemingway;    The Old Man and The Sea;   1952;               104;               250.00;
+
